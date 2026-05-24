@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>surprise</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<section class="block">
+
+<h1>
+СЮРПРИЗ
+</h1>
+
+<button onclick="playVoice()">
+ПРОСЛУШАТЬ ПОЗДРАВЛЕНИЕ
+</button>
+
+<audio id="voiceAudio" src="voice.mp3"></audio>
+
+</section>
+
+<section class="block">
+
+<h2>
+ФОТО НА ПАМЯТЬ
+</h2>
+
+<img
+src="photo1.png"
+id="photo"
+style="
+width:100%;
+border-radius:25px;
+margin:20px 0;
+">
+
+<button onclick="changePhoto()">
+СДЕЛАТЬ ФОТО
+</button>
+
+</section>
+
+<section class="block">
+
+  <h2>
+    ТАААКС ТЕПЕРЬ ВРЕМЯ ПОДАРКОВ
+  </h2>
+
+  <div class="gifts">
+
+    <a href="gift1.html" class="gift-item">
+      <div class="gift-image"></div>
+      <p>подарок 1</p>
+    </a>
+
+    <a href="gift2.html" class="gift-item">
+      <div class="gift-image"></div>
+      <p>подарок 2</p>
+    </a>
+
+    <a href="gift3.html" class="gift-item">
+      <div class="gift-image"></div>
+      <p>подарок 3</p>
+    </a>
+
+  </div>
+
+</section>
+
+</body>
+</html>
